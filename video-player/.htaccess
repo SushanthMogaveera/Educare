@@ -1,0 +1,12 @@
+# Options +Multiviews
+RewriteEngine On
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+
+RewriteRule ^watch/([^/\.]+)/?$ watch.php?v=$1
+RewriteRule ^admin/([create]+)/?$ ./admin/add_video.php?type=$1
+RewriteRule ^admin/([create]+)/([a-zA-Z]+)?$ ./admin/add_video.php?type=$1&player=$2
+RewriteRule ^admin/([edit]+)/([^/\.]+)/?$ ./admin/edit_video.php?type=$1&v=$2

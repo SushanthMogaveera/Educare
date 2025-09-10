@@ -1,0 +1,14 @@
+<i class='bx bx-plus'></i>
+
+
+<i class='bx bx-minus' ></i>
+
+<i class='bx bxl-meta' ></i>
+
+<i class='bx bxl-youtube' ></i>
+
+<i class='bx bxl-instagram-alt' ></i>
+
+<i class='bx bxl-twitter' ></i>
+
+<i class='bx bxl-linkedin-square' ></i>
